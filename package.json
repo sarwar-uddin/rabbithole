@@ -1,0 +1,25 @@
+{
+  "name": "rabbithole",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A detective game played on real museum objects: follow leads down the rabbit hole, then pin where and when it came from.",
+  "license": "AGPL-3.0-or-later",
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "dev": "bun --filter @rabbithole/web dev",
+    "build": "bun --filter @rabbithole/web build",
+    "typecheck": "tsc --noEmit -p packages/core && tsc --noEmit -p apps/web",
+    "lint": "oxlint .",
+    "format": "oxfmt .",
+    "test": "vitest run",
+    "check": "bun run typecheck && bun run lint && bun run test"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}

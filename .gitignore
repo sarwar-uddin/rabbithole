@@ -1,0 +1,10 @@
+node_modules/
+dist/
+data/cache/
+data/.venv/
+data/out/
+*.log
+.DS_Store
+test-results/
+playwright-report/
+__pycache__/
